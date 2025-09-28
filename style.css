@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(216, 223, 253);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header{
+    background: #2225dd;
+    padding: 15px 20px;
+    border-bottom: 3px solid rgb(129, 21, 21);
+}
+
+header .contenair{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header .logo{
+    height: 80px;
+    border-radius: 80px;
+
+}
+header nav ul{
+    display: flex;
+    gap:20px;
+}
+header nav a{
+    color: antiquewhite;
+    font-weight: bold;
+}
+#about .hero{
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+.div_about{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+main{
+    max-width:600px ;
+}
+aside{
+    max-width: 300px;
+}
+
+@media screen and (max-width:768px) {
+    .her{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    header nav ul{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+}
